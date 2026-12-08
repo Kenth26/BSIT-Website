@@ -3,9 +3,22 @@
 }
 
 body {
-    background-color: white;
+    background-color: #6b1d2a;
     font-family: "DM Sans", sans-serif;
     margin: 0;
+}
+
+main {
+    animation: load-main 0.7s ease-out;
+}
+
+@keyframes load-main {
+    from {
+        transform: translateY(5px);
+    }
+    to {
+        transform: translateY(0)
+    }
 }
 
 .content-nav {
@@ -15,6 +28,19 @@ body {
     position: sticky;
     top: 0;
     z-index: 100;
+}
+
+.index-landing .content-nav {
+    animation: load-header 0.7s ease-out;
+}
+
+@keyframes load-header {
+    from {
+        transform: translateY(-10px);
+    }
+    to {
+        transform: translateY(0);
+    }
 }
 
 .content-nav nav ul {
@@ -79,6 +105,7 @@ body {
 
 .headers {
     margin-top: -100px;
+    animation: left-slide-in 0.7s ease-out;
 }
 
 .headers h1 {
@@ -123,6 +150,7 @@ body {
 .landing-img {
     margin-top: -55px;
     margin-right: 20px;
+    animation: right-slide-in 0.7s ease-out;
 }
 
 .landing-img img {
@@ -154,6 +182,7 @@ body {
 .landing-aboutus {
     text-align: center;
     width: 60%;
+    animation: left-slide-in 0.7s ease-out;
 }
 
 .landing-aboutus p {
@@ -196,6 +225,7 @@ body {
 .landing-aboutus-img {
     float: right;
     margin-top: 20px;
+    animation: right-slide-in 0.7s ease-out;
 }
 
 .landing-aboutus-img img {
@@ -234,6 +264,7 @@ body {
     margin-left: auto;
     border-radius: 20px;
     padding: 10px;
+    animation: top-slide-in 0.7s ease-out;
 }
 
 .exploremore-container {
@@ -253,9 +284,14 @@ body {
     transform: scale(1.08);
 }
 
-.explore-faculty-container, .explore-events-container,
+.explore-faculty-container, .explore-events-container {
+    margin: 5px;
+    animation: left-slide-in 0.7s ease-out;
+}
+
 .explore-achievements-container, .explore-contacts-container {
     margin: 5px;
+    animation: right-slide-in 0.7s ease-out;
 }
 
 .explore-faculty-container img, .explore-events-container img,
@@ -1607,6 +1643,33 @@ body {
 
 #menu-toggle, .hamburger {
     display: none;
+}
+
+@keyframes left-slide-in {
+    from {
+        transform: translateX(-20px);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes right-slide-in {
+    from {
+        transform: translateX(20px);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes top-slide-in {
+    from {
+        transform: translateY(-20px);
+    }
+    to {
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 1200px) {
